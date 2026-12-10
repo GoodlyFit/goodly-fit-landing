@@ -63,6 +63,18 @@
       "use": "@vercel/static"
     }
   ],
+  "redirects": [
+    {
+      "source": "/politicas/:slug(camilo-yanez|camilo)",
+      "destination": "/politicas/camilo-yanes",
+      "permanent": true
+    },
+    {
+      "source": "/terminos/:slug(camilo-yanez|camilo)",
+      "destination": "/terminos/camilo-yanes",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/centrocontrol",
